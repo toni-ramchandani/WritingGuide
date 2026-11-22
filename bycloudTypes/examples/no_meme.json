@@ -1,0 +1,81 @@
+{
+  "schema_version": "2.0",
+  "episode_id": "toy_state_path",
+  "script_revision": "r1",
+  "title": "Three states, one path",
+  "stage": "plan_complete",
+  "fps": 24,
+  "target_frames": 576,
+  "max_generated_clips": 0,
+  "tools": {
+    "resolve": "assumed"
+  },
+  "sources": [],
+  "claims": [
+    {
+      "id": "ILL01",
+      "kind": "illustrative",
+      "text": "A toy three-state path only; no product behaviour.",
+      "source_ids": []
+    }
+  ],
+  "assets": [
+    {
+      "id": "STATE01",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    }
+  ],
+  "jobs": [
+    {
+      "id": "JS1",
+      "asset_id": "STATE01",
+      "route": "editor",
+      "tool": "resolve",
+      "input_asset_ids": [],
+      "mode": "Graphics/compositing",
+      "instruction": "C02: show three boxes A, B, C. First arrow A to B, then B to C. Keep labels fixed; no additional reaction.",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "frames": 288,
+      "narration": "Teen boxes lo: A, B aur C. Pehla event A se B jaata hai. Ab isi path ko screen par follow karo.",
+      "narration_sha256": "0392e57164e94d56369c8bfb7184cb8daeb34743adddca25e9b916894e590848",
+      "component": "C02",
+      "claim_ids": [
+        "ILL01"
+      ],
+      "visual_asset_id": "STATE01",
+      "voice": {
+        "status": "estimated",
+        "frames": null
+      },
+      "pause_windows": [],
+      "memes": [],
+      "no_meme_reason": "The explanation needs an uninterrupted visual path."
+    },
+    {
+      "id": "S02",
+      "frames": 288,
+      "narration": "Doosra event B se C jaata hai. Is toy example mein arrow ka order important hai. Yahan extra reaction ki zaroorat nahi.",
+      "narration_sha256": "1d2c94b6d1d0eb113a280a8f221623e3677c24447ef9bcb05b6e780c04c2838f",
+      "component": "C02",
+      "claim_ids": [
+        "ILL01"
+      ],
+      "visual_asset_id": "STATE01",
+      "voice": {
+        "status": "estimated",
+        "frames": null
+      },
+      "pause_windows": [],
+      "memes": [],
+      "no_meme_reason": "The explanation needs an uninterrupted visual path."
+    }
+  ]
+}

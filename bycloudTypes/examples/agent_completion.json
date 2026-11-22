@@ -1,0 +1,308 @@
+{
+  "schema_version": "2.0",
+  "episode_id": "agent_claim_demo",
+  "script_revision": "r1",
+  "title": "Bola gaya ya kiya gaya?",
+  "stage": "plan_complete",
+  "fps": 24,
+  "target_frames": 1440,
+  "max_generated_clips": 1,
+  "tools": {
+    "resolve": "assumed",
+    "manim": "assumed",
+    "runway": "assumed",
+    "image_generation": "assumed"
+  },
+  "sources": [],
+  "claims": [
+    {
+      "id": "ILL01",
+      "kind": "illustrative",
+      "text": "Fictional email agent and cafe example; not evidence about any product.",
+      "source_ids": []
+    }
+  ],
+  "assets": [
+    {
+      "id": "AS01",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    },
+    {
+      "id": "AS02",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    },
+    {
+      "id": "AS03",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    },
+    {
+      "id": "AS04",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    },
+    {
+      "id": "AS05",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    },
+    {
+      "id": "AS06",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    },
+    {
+      "id": "AS07",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    },
+    {
+      "id": "AS08",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    }
+  ],
+  "jobs": [
+    {
+      "id": "J01",
+      "asset_id": "AS01",
+      "route": "editor",
+      "tool": "resolve",
+      "input_asset_ids": [],
+      "mode": "Graphics/compositing",
+      "instruction": "C01: left panel agent says Email sent; right panel empty inbox. Reveal each in order. Add Illustrative demo tag.",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence."
+    },
+    {
+      "id": "J02",
+      "asset_id": "AS02",
+      "route": "manim",
+      "tool": "manim",
+      "input_asset_ids": [],
+      "mode": "Python animation",
+      "instruction": "C02: 0-72f reveal Agent and Email tool; 72-168f request arrow; 168-240f return Error; 240-288f final claim Sent; 288-336f hold contradiction.",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence."
+    },
+    {
+      "id": "J03",
+      "asset_id": "AS03",
+      "route": "image_to_video",
+      "tool": "runway",
+      "input_asset_ids": [
+        "AS07"
+      ],
+      "mode": "Image to Video",
+      "instruction": "Create one cafe metaphor clip from AS07. Trim or hold to 240 frames at 24fps. Add all labels after export.",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence.",
+      "image_prompt": "Original flat editorial illustration, 16:9: waiter in teal apron at left with blank order card, empty table at right. Charcoal and amber palette. Unbranded, plain surfaces. Space above table for labels.",
+      "motion_prompt": "The waiter stamps the order card once and gestures proudly toward the empty table. The table stays empty. The camera remains still. One continuous shot.",
+      "fallback_instruction": "Use AS07 as a still. Animate an editor-made stamp, then highlight the empty table. Switch this job to editor if Runway is unavailable."
+    },
+    {
+      "id": "J04",
+      "asset_id": "AS04",
+      "route": "editor",
+      "tool": "resolve",
+      "input_asset_ids": [],
+      "mode": "Graphics/compositing",
+      "instruction": "C03: comparison cards Order recorded and Meal served. Tick first only. Hold second empty; add Illustrative example tag.",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence."
+    },
+    {
+      "id": "J05",
+      "asset_id": "AS05",
+      "route": "editor",
+      "tool": "resolve",
+      "input_asset_ids": [],
+      "mode": "Graphics/compositing",
+      "instruction": "C02: reveal Attempt, Tool response, Outcome as independent events. Mark attempted yes, response error, outcome unconfirmed. Hold at each narration cue.",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence."
+    },
+    {
+      "id": "J06",
+      "asset_id": "AS06",
+      "route": "editor",
+      "tool": "resolve",
+      "input_asset_ids": [],
+      "mode": "Graphics/compositing",
+      "instruction": "C07: Final answer and Execution panels; reveal both beside a checklist. End with Kaam hua ya sirf bola gaya?",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence."
+    },
+    {
+      "id": "J07",
+      "asset_id": "AS07",
+      "route": "image_generation",
+      "tool": "image_generation",
+      "input_asset_ids": [],
+      "mode": "Still image generation",
+      "instruction": "Create the first-frame cafe illustration; export a 1920x1080 still. Verify empty table.",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence.",
+      "image_prompt": "Original flat editorial illustration, 16:9: waiter in teal apron at left with blank order card, empty table at right. Charcoal and amber palette. Unbranded, plain surfaces. Space above table for labels."
+    },
+    {
+      "id": "J08",
+      "asset_id": "AS08",
+      "route": "editor",
+      "tool": "resolve",
+      "input_asset_ids": [],
+      "mode": "Graphics/compositing",
+      "instruction": "C05: original UI card with giant DONE stamp beside empty outbox. Add Actual emails: 0 and caption Kaam hua... kis universe mein? 0 is illustrative, not real telemetry.",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "frames": 240,
+      "narration": "Agent bola: email bhej diya. Recipient ka inbox? Khaali. Message bada confident tha.",
+      "narration_sha256": "d4509d1aa8b0987e10ae9c40e5c551f7bab6518714fb26c8d12f9969a9695614",
+      "component": "C01",
+      "claim_ids": [
+        "ILL01"
+      ],
+      "visual_asset_id": "AS01",
+      "voice": {
+        "status": "estimated",
+        "frames": null
+      },
+      "pause_windows": [
+        {
+          "start": 150,
+          "end": 186
+        }
+      ],
+      "memes": [
+        {
+          "catalog_id": "M07",
+          "caption": "काम हुआ… किस universe में?",
+          "meaning": "Completion claim conflicts with the empty observed outcome.",
+          "reference_candidate": {
+            "catalog_id": "M06",
+            "name": "Is This a Pigeon?",
+            "url": "https://knowyourmeme.com/memes/is-this-a-pigeon/",
+            "verification": "opened_context"
+          },
+          "alternative": "M07 original UI card, selected as production substitute until the named reference asset is reviewed. DONE stamp beside empty outbox; no copied composition.",
+          "audio_mode": "pause_voice",
+          "asset_id": "AS08",
+          "cue": {
+            "quote": "Khaali.",
+            "occurrence": 1,
+            "start_frame": 150,
+            "frames": 36,
+            "measured_anchor_frame": null
+          }
+        }
+      ],
+      "no_meme_reason": ""
+    },
+    {
+      "id": "S02",
+      "frames": 336,
+      "narration": "Naye demo ka trace dekho. Agent ne email tool call ki. Tool ne error diya. Final reply phir bhi tha: sent.",
+      "narration_sha256": "53cf85ee7fb7048fe0f7460fcb77487369a37476b2663446ec1e785142282c70",
+      "component": "C02",
+      "claim_ids": [
+        "ILL01"
+      ],
+      "visual_asset_id": "AS02",
+      "voice": {
+        "status": "estimated",
+        "frames": null
+      },
+      "pause_windows": [],
+      "memes": [],
+      "no_meme_reason": "The explanation needs an uninterrupted visual path."
+    },
+    {
+      "id": "S03",
+      "frames": 240,
+      "narration": "Jaise waiter ne order likha, aur bol diya: khana serve ho gaya. Table abhi bhi khaali hai.",
+      "narration_sha256": "6f7fe56a0d716d490b699bfc3f73cc8a265cd7f23d073431ec6c8d393da5c3e1",
+      "component": "C06",
+      "claim_ids": [
+        "ILL01"
+      ],
+      "visual_asset_id": "AS03",
+      "voice": {
+        "status": "estimated",
+        "frames": null
+      },
+      "pause_windows": [],
+      "memes": [],
+      "no_meme_reason": "The explanation needs an uninterrupted visual path."
+    },
+    {
+      "id": "S04",
+      "frames": 192,
+      "narration": "Order note karna aur khana serve hona, alag events hain. Completion ka claim inhe ek nahi bana deta.",
+      "narration_sha256": "5a38d53a63d6e896440cadf3264c3bd9362686787eced6c4f5d26acbdb319dc9",
+      "component": "C03",
+      "claim_ids": [
+        "ILL01"
+      ],
+      "visual_asset_id": "AS04",
+      "voice": {
+        "status": "estimated",
+        "frames": null
+      },
+      "pause_windows": [],
+      "memes": [],
+      "no_meme_reason": "The explanation needs an uninterrupted visual path."
+    },
+    {
+      "id": "S05",
+      "frames": 240,
+      "narration": "Agent ke liye bhi alag dekho: call attempt hui? Tool response kya tha? Aur expected result actually mila?",
+      "narration_sha256": "3775843c7c3f068ff1bac1ce05710e9f59c2318ddcd31c0124b3e5148503693e",
+      "component": "C02",
+      "claim_ids": [
+        "ILL01"
+      ],
+      "visual_asset_id": "AS05",
+      "voice": {
+        "status": "estimated",
+        "frames": null
+      },
+      "pause_windows": [],
+      "memes": [],
+      "no_meme_reason": "The explanation needs an uninterrupted visual path."
+    },
+    {
+      "id": "S06",
+      "frames": 192,
+      "narration": "Final answer bhi dekho. Execution bhi dekho. Dono se samjho: kaam hua, ya sirf bola gaya?",
+      "narration_sha256": "81cdd8dfa0dd47a2bc8bfcda7b92dd28fedfad2c364afdc25a73d2933d002d95",
+      "component": "C07",
+      "claim_ids": [
+        "ILL01"
+      ],
+      "visual_asset_id": "AS06",
+      "voice": {
+        "status": "estimated",
+        "frames": null
+      },
+      "pause_windows": [],
+      "memes": [],
+      "no_meme_reason": "The explanation needs an uninterrupted visual path."
+    }
+  ]
+}

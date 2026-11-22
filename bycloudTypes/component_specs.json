@@ -1,0 +1,114 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "content_rect": [
+    96,
+    100,
+    1728,
+    700
+  ],
+  "caption_rect": [
+    96,
+    840,
+    1728,
+    160
+  ],
+  "source_position": [
+    96,
+    52
+  ],
+  "palette": {
+    "background": "#111827",
+    "active": "#22D3EE",
+    "question": "#FBBF24",
+    "error": "#F87171"
+  },
+  "fonts": {
+    "hindi": "Noto Sans Devanagari",
+    "latin": "Noto Sans",
+    "status": "not tested on user system"
+  },
+  "components": [
+    {
+      "id": "C01",
+      "name": "Problem reveal",
+      "props": [
+        "claim",
+        "observed_result",
+        "illustration_tag"
+      ],
+      "layout": "Two panels; claim left, evidence right. Reveal in narration order."
+    },
+    {
+      "id": "C02",
+      "name": "Trace or mechanism",
+      "props": [
+        "nodes <= 4",
+        "edges",
+        "active_step",
+        "claim_ids",
+        "illustration_tag"
+      ],
+      "layout": "Left-to-right path inside content rectangle. One highlighted step at a time."
+    },
+    {
+      "id": "C03",
+      "name": "Comparison",
+      "props": [
+        "left_label",
+        "right_label",
+        "left_state",
+        "right_state"
+      ],
+      "layout": "Equal panels, independent state indicators. Do not imply a false binary."
+    },
+    {
+      "id": "C04",
+      "name": "Metric or cost",
+      "props": [
+        "values",
+        "units",
+        "data_source",
+        "illustrative"
+      ],
+      "layout": "Large number or simple bars; source or illustrative label always visible."
+    },
+    {
+      "id": "C05",
+      "name": "Reaction",
+      "props": [
+        "asset_id",
+        "caption",
+        "anchor",
+        "frames",
+        "audio_mode"
+      ],
+      "layout": "Overlay under one-third of content area or dedicated cutaway; keep captions unobstructed."
+    },
+    {
+      "id": "C06",
+      "name": "Visual metaphor",
+      "props": [
+        "input_image",
+        "motion_prompt",
+        "metaphor_label",
+        "fallback_still"
+      ],
+      "layout": "Full-width image with labels composited later; explicitly illustrative."
+    },
+    {
+      "id": "C07",
+      "name": "Evidence and caveat",
+      "props": [
+        "takeaway",
+        "claim_ids",
+        "source_label",
+        "limitation"
+      ],
+      "layout": "Takeaway prominent, evidence link/reference secondary, caveat readable."
+    }
+  ]
+}

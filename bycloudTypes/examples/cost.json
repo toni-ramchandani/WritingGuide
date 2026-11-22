@@ -1,0 +1,125 @@
+{
+  "schema_version": "2.0",
+  "episode_id": "toy_cost",
+  "script_revision": "r1",
+  "title": "Bas ek agent aur",
+  "stage": "plan_complete",
+  "fps": 24,
+  "target_frames": 600,
+  "max_generated_clips": 0,
+  "tools": {
+    "resolve": "assumed"
+  },
+  "sources": [],
+  "claims": [
+    {
+      "id": "ILL01",
+      "kind": "illustrative",
+      "text": "Toy cost example only; no provider pricing.",
+      "source_ids": []
+    }
+  ],
+  "assets": [
+    {
+      "id": "COST01",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    },
+    {
+      "id": "COST02",
+      "status": "planned",
+      "reuse": "unknown",
+      "path": null,
+      "fallback_id": null
+    }
+  ],
+  "jobs": [
+    {
+      "id": "JC1",
+      "asset_id": "COST01",
+      "route": "editor",
+      "tool": "resolve",
+      "input_asset_ids": [],
+      "mode": "Graphics/compositing",
+      "instruction": "C04: toy call counter 1, 2, 3; illustrative units only, no rupee or vendor claim.",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence."
+    },
+    {
+      "id": "JC2",
+      "asset_id": "COST02",
+      "route": "editor",
+      "tool": "resolve",
+      "input_asset_ids": [],
+      "mode": "Graphics/compositing",
+      "instruction": "C05: original receipt unrolls after the third toy call. Add Bas ek agent aur. Stop before covering source tag.",
+      "acceptance": "Labels match narration; text readable; no unlabelled invented evidence."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "S01",
+      "frames": 360,
+      "narration": "Toy example lo. Ek request ne teen tool calls ki. Ab ek aur agent jodo. Calls count karo, sirf agent count nahi.",
+      "narration_sha256": "45bdd659eff32688cc7bfe3d724c62c3f2686b7a4629ecba5626c656f930f794",
+      "component": "C04",
+      "claim_ids": [
+        "ILL01"
+      ],
+      "visual_asset_id": "COST01",
+      "voice": {
+        "status": "estimated",
+        "frames": null
+      },
+      "pause_windows": [],
+      "memes": [],
+      "no_meme_reason": "The explanation needs an uninterrupted visual path."
+    },
+    {
+      "id": "S02",
+      "frames": 240,
+      "narration": "Bas ek agent aur. Aur uske saath ek aur receipt. Is example mein bill sirf ek visual joke hai.",
+      "narration_sha256": "d3c02484b03c9b1d63dd121c012982e49562318065ee68c575f73ffd0ccbf92f",
+      "component": "C05",
+      "claim_ids": [
+        "ILL01"
+      ],
+      "visual_asset_id": "COST02",
+      "voice": {
+        "status": "estimated",
+        "frames": null
+      },
+      "pause_windows": [
+        {
+          "start": 60,
+          "end": 108
+        }
+      ],
+      "memes": [
+        {
+          "catalog_id": "M10",
+          "caption": "बस एक agent और",
+          "meaning": "Additional activity brings overlooked work; toy receipt joke, not a pricing estimate.",
+          "reference_candidate": {
+            "catalog_id": "M10",
+            "name": "Bill arrives — original format",
+            "url": null,
+            "verification": "original_brief"
+          },
+          "alternative": "Your own desk shot showing paper receipts piling up.",
+          "audio_mode": "pause_voice",
+          "asset_id": "COST02",
+          "cue": {
+            "quote": "Bas ek agent aur.",
+            "occurrence": 1,
+            "start_frame": 60,
+            "frames": 48,
+            "measured_anchor_frame": null
+          }
+        }
+      ],
+      "no_meme_reason": ""
+    }
+  ]
+}

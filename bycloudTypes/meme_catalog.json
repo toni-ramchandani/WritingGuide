@@ -1,0 +1,112 @@
+[
+  {
+    "id": "M01",
+    "name": "Control Uday Control",
+    "use_when": "Escalating frustration; after a retry loop or repeated failure has been shown",
+    "caption_example": "“Agent: bas ek aur retry…”",
+    "reference_or_route": "Shemaroo PrimeScreen reference: https://www.youtube.com/watch?v=rAfPxa-MJRY ; search-indexed only",
+    "original_alternative": "Record your own reaction: glance at failure counter, inhale, put hand down slowly; caption “Retry limit yaad hai?”",
+    "verification": "search_only",
+    "reuse": "unknown",
+    "media_file": null
+  },
+  {
+    "id": "M02",
+    "name": "25 din me paisa double",
+    "use_when": "An implausible performance or cost claim, immediately after clearly identifying it as a claim",
+    "caption_example": "“Ek prompt. Poora enterprise automate.”",
+    "reference_or_route": "Shemaroo Shorties reference: https://www.youtube.com/watch?v=06vnHXgL3Xs ; search-indexed only",
+    "original_alternative": "Original sales-pitch card: enormous promise flips to tiny “conditions apply”; avoid copying a film performance",
+    "verification": "search_only",
+    "reuse": "unknown",
+    "media_file": null
+  },
+  {
+    "id": "M03",
+    "name": "This Is Fine",
+    "use_when": "A system appears calm while visible failures accumulate",
+    "caption_example": "Dashboard: “All good”; separate evidence: missing events",
+    "reference_or_route": "Context reference: https://knowyourmeme.com/memes/this-is-fine/",
+    "original_alternative": "Original Byte sees an error counter rise, calmly turns the monitor away; different staging and composition",
+    "verification": "context_reference",
+    "reuse": "unknown",
+    "media_file": null
+  },
+  {
+    "id": "M04",
+    "name": "Two Buttons / Daily Struggle",
+    "use_when": "A real trade-off after both choices have been explained",
+    "caption_example": "Buttons: “Lower latency” / “More verification”",
+    "reference_or_route": "Context reference: https://knowyourmeme.com/memes/daily-struggle-two-buttons",
+    "original_alternative": "Original balancing-scale graphic with a latency weight and a verification weight; show the specific context, not a universal incompatibility",
+    "verification": "context_reference",
+    "reuse": "unknown",
+    "media_file": null
+  },
+  {
+    "id": "M05",
+    "name": "Confused Math Lady",
+    "use_when": "Brief audience confusion after introducing multiple competing measures, followed by an explanation",
+    "caption_example": "“Accuracy badhi. User complaints bhi badhi?”",
+    "reference_or_route": "Context reference: https://knowyourmeme.com/memes/confused-math-lady",
+    "original_alternative": "Your own puzzled reaction plus your own metric cards, then immediately isolate the two relevant measures",
+    "verification": "context_reference",
+    "reuse": "unknown",
+    "media_file": null
+  },
+  {
+    "id": "M06",
+    "name": "Is This a Pigeon?",
+    "use_when": "One thing is confidently misidentified as another; after exposing the category error",
+    "caption_example": "Object label “Fluent answer”; question “Is this correctness?”",
+    "reference_or_route": "Context reference: https://knowyourmeme.com/memes/is-this-a-pigeon/",
+    "original_alternative": "Original three-state UI: “Answer generated”, “Action attempted”, “Action confirmed”; only the first lights up",
+    "verification": "context_reference",
+    "reuse": "unknown",
+    "media_file": null
+  },
+  {
+    "id": "M07",
+    "name": "Success banner / failed outcome — original channel format",
+    "use_when": "A completion claim contradicts observed action",
+    "caption_example": "“Kaam ho gaya” badge beside an empty outbox",
+    "reference_or_route": "Create a new UI card in Resolve or another compositor; no third-party screenshot",
+    "original_alternative": "Record yourself celebrating, then checking the empty result; no film dialogue or borrowed music",
+    "verification": "original_brief",
+    "reuse": "unknown",
+    "media_file": null
+  },
+  {
+    "id": "M08",
+    "name": "Confidence vs evidence — original channel format",
+    "use_when": "Certainty outruns evidence; after showing the evidence gap",
+    "caption_example": "Two meters: “Confidence” rises; “Evidence” stays empty",
+    "reference_or_route": "Original animated bars with illustrative labels, not measured model confidence",
+    "original_alternative": "Byte brings a giant approval stamp to a blank report",
+    "verification": "original_brief",
+    "reuse": "unknown",
+    "media_file": null
+  },
+  {
+    "id": "M09",
+    "name": "One more framework — original channel format",
+    "use_when": "A fix adds complexity without addressing the demonstrated cause",
+    "caption_example": "Tiny broken wire; enormous new control panel appears",
+    "reference_or_route": "Original graphic: successive boxes obscure the still-disconnected wire",
+    "original_alternative": "Your own desk shot adding sticky notes while ignoring the unplugged cable",
+    "verification": "original_brief",
+    "reuse": "unknown",
+    "media_file": null
+  },
+  {
+    "id": "M10",
+    "name": "Bill arrives — original channel format",
+    "use_when": "A capability discussion reaches resource costs",
+    "caption_example": "A long receipt unrolls after “Bas ek agent aur”",
+    "reference_or_route": "Original receipt illustration; add all text in the editor",
+    "original_alternative": "Byte's eye narrows as a paper receipt rolls off screen; generated reaction or simple keyframes",
+    "verification": "original_brief",
+    "reuse": "unknown",
+    "media_file": null
+  }
+]

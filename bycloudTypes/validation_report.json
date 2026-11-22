@@ -1,0 +1,106 @@
+{
+  "review_date": "2026-11-22",
+  "guide_version": "2.1",
+  "schema_version": "2.0",
+  "python_version": "3.12.14",
+  "validation_type": "Hand-authored fixtures and deterministic structural checks; no independent model, audio, render or audience evaluation.",
+  "tests_run": 32,
+  "test_failures": 0,
+  "test_errors": 0,
+  "all_tests_passed": true,
+  "plans": {
+    "agent_completion.json": {
+      "structural_valid": true,
+      "errors": [],
+      "warnings": [
+        "Plan structure can pass while media production remains incomplete."
+      ],
+      "assembly_blockers": [
+        "AS01: media file not supplied",
+        "AS01: media has not been reviewed",
+        "AS01: reuse decision unresolved",
+        "AS01: tool resolve availability unconfirmed",
+        "AS02: media file not supplied",
+        "AS02: media has not been reviewed",
+        "AS02: reuse decision unresolved",
+        "AS02: tool manim availability unconfirmed",
+        "AS03: media file not supplied",
+        "AS03: media has not been reviewed",
+        "AS03: reuse decision unresolved",
+        "AS03: tool runway availability unconfirmed",
+        "AS04: media file not supplied",
+        "AS04: media has not been reviewed",
+        "AS04: reuse decision unresolved",
+        "AS04: tool resolve availability unconfirmed",
+        "AS05: media file not supplied",
+        "AS05: media has not been reviewed",
+        "AS05: reuse decision unresolved",
+        "AS05: tool resolve availability unconfirmed",
+        "AS06: media file not supplied",
+        "AS06: media has not been reviewed",
+        "AS06: reuse decision unresolved",
+        "AS06: tool resolve availability unconfirmed",
+        "AS07: media file not supplied",
+        "AS07: media has not been reviewed",
+        "AS07: reuse decision unresolved",
+        "AS07: tool image_generation availability unconfirmed",
+        "AS08: media file not supplied",
+        "AS08: media has not been reviewed",
+        "AS08: reuse decision unresolved",
+        "AS08: tool resolve availability unconfirmed",
+        "S01: voice and cue timings still estimated",
+        "S02: voice and cue timings still estimated",
+        "S03: voice and cue timings still estimated",
+        "S04: voice and cue timings still estimated",
+        "S05: voice and cue timings still estimated",
+        "S06: voice and cue timings still estimated"
+      ],
+      "scene_count": 6,
+      "selected_generated_clips": 1,
+      "total_frames": 1440,
+      "limits": "Checks references and arithmetic only. Does not verify claims, URLs, permissions, semantic fit, audio alignment, visual quality, or humour."
+    },
+    "cost.json": {
+      "structural_valid": true,
+      "errors": [],
+      "warnings": [
+        "Plan structure can pass while media production remains incomplete."
+      ],
+      "assembly_blockers": [
+        "COST01: media file not supplied",
+        "COST01: media has not been reviewed",
+        "COST01: reuse decision unresolved",
+        "COST01: tool resolve availability unconfirmed",
+        "COST02: media file not supplied",
+        "COST02: media has not been reviewed",
+        "COST02: reuse decision unresolved",
+        "COST02: tool resolve availability unconfirmed",
+        "S01: voice and cue timings still estimated",
+        "S02: voice and cue timings still estimated"
+      ],
+      "scene_count": 2,
+      "selected_generated_clips": 0,
+      "total_frames": 600,
+      "limits": "Checks references and arithmetic only. Does not verify claims, URLs, permissions, semantic fit, audio alignment, visual quality, or humour."
+    },
+    "no_meme.json": {
+      "structural_valid": true,
+      "errors": [],
+      "warnings": [
+        "Plan structure can pass while media production remains incomplete."
+      ],
+      "assembly_blockers": [
+        "S01: voice and cue timings still estimated",
+        "S02: voice and cue timings still estimated",
+        "STATE01: media file not supplied",
+        "STATE01: media has not been reviewed",
+        "STATE01: reuse decision unresolved",
+        "STATE01: tool resolve availability unconfirmed"
+      ],
+      "scene_count": 2,
+      "selected_generated_clips": 0,
+      "total_frames": 576,
+      "limits": "Checks references and arithmetic only. Does not verify claims, URLs, permissions, semantic fit, audio alignment, visual quality, or humour."
+    }
+  }
+}

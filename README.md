@@ -1,6 +1,6 @@
 # WritingGuide
 
-An editorial system for original, technically rigorous articles about AI, software, and engineering. **The writing style and the technical quality gates are separate decisions.**
+An editorial system for original, technically rigorous articles and Hindi/Hinglish technical videos about AI, software, and engineering. **The writing style and the technical quality gates are separate decisions.**
 
 ## Start here
 
@@ -11,6 +11,7 @@ An editorial system for original, technically rigorous articles about AI, softwa
 | [Technical Article Editorial Kit](Technical_Article_Editorial_Kit_v1_0/00_START_HERE.md) | Separate templates, claim register, diagrams, prompts, and review protocol | Research and production workflow |
 | [Zen Style Writing Pack](Zen_Style_Writing_Pack/README.md) | A distinct, more restrained explanatory approach | Explicitly requested Zen-style pieces or shorter conceptual explainers |
 | [SeriousStyle](seriousstyle/README.md) | **Plain, exact, decision-oriented writing**: stable terms, explicit responsibility, semantic preservation, evidence limits | Technical reports, status updates, design reviews, decision memos, and incident reports |
+| [bycloudTypes](bycloudTypes/README.md) | **Hindi/Hinglish video production planning**: narration, meme recommendations and exact cues, animation jobs, reusable layouts, and structural checks | Technical YouTube explainers with selective humour |
 
 **Zain is not Zen.** These names refer to distinct writing approaches. The Zain pack records the author's repeatedly requested approach to Zain Anwer-inspired technical storytelling, not an assertion that the creator endorses or follows this guide. The Zen pack remains available, unchanged.
 
@@ -34,3 +35,4 @@ The practical path is in [the Zain article worksheet](Zain_Style_Writing_Pack/AR
 > Use the Zain Style Writing Pack as the narrative standard and the Technical Article Master Playbook as the factual standard. Research **[TOPIC]** using authoritative sources; produce a one-page thesis/reader brief, a causal section spine, a running worked example, an evidence map, and a figure storyboard. Challenge anything unsupported. If I request section-by-section drafting, stop after the requested section. Otherwise draft only once the brief is complete. Keep publication SEO/AEO/GEO metadata outside the article body.
 
 **Not an endorsement or a reproduction of any third-party writer's prose.** The goal is an independent authorial voice, shaped by the author's requirements and verified engineering evidence.
+
