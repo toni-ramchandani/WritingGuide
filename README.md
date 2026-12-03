@@ -12,6 +12,7 @@ An editorial system for original, technically rigorous articles and Hindi/Hingli
 | [Zen Style Writing Pack](Zen_Style_Writing_Pack/README.md) | A distinct, more restrained explanatory approach | Explicitly requested Zen-style pieces or shorter conceptual explainers |
 | [SeriousStyle](seriousstyle/README.md) | **Plain, exact, decision-oriented writing**: stable terms, explicit responsibility, semantic preservation, evidence limits | Technical reports, status updates, design reviews, decision memos, and incident reports |
 | [bycloudTypes](bycloudTypes/README.md) | **Hindi/Hinglish video production planning**: narration, meme recommendations and exact cues, animation jobs, reusable layouts, and structural checks | Technical YouTube explainers with selective humour |
+| [TRStyle](TRStyle/README.md) | **Original Hindi/Hinglish AI comedy and solo video production**: absurd hooks, real voice, selective face-camera, meme research and render handoff | Claude Lag Gaye Re Bhaiya and related technical series |
 
 **Zain is not Zen.** These names refer to distinct writing approaches. The Zain pack records the author's repeatedly requested approach to Zain Anwer-inspired technical storytelling, not an assertion that the creator endorses or follows this guide. The Zen pack remains available, unchanged.
 
