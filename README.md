@@ -9,6 +9,7 @@ An editorial system for original, technically rigorous articles and Hindi/Hingli
 | [Zain Style Writing Pack](Zain_Style_Writing_Pack/README.md) | **Default narrative voice**: curiosity-led technical storytelling, connected prose, mechanism, examples, and earned conclusions | Medium articles, engineering essays, deep technical explainers |
 | [Technical Article Editorial Master Playbook](TECHNICAL_ARTICLE_MASTER_PLAYBOOK_v1_0.md) | **Technical and evidence controls**: thesis, breadth/depth/height, source register, diagrams, verification, review gates | Every substantive engineering article |
 | [Technical Article Editorial Kit](Technical_Article_Editorial_Kit_v1_0/00_START_HERE.md) | Separate templates, claim register, diagrams, prompts, and review protocol | Research and production workflow |
+| [Towards Data Science Guide](Towards_Data_Science/TDS_WRITING_GUIDE.md) | **TDS-specific publication review**: original contribution, archive comparison, author ownership, evidence, permissions and submission preview | Articles intended for Towards Data Science; use alongside the selected narrative guide and technical checks |
 | [Zen Style Writing Pack](Zen_Style_Writing_Pack/README.md) | A distinct, more restrained explanatory approach | Explicitly requested Zen-style pieces or shorter conceptual explainers |
 | [SeriousStyle](seriousstyle/README.md) | **Plain, exact, decision-oriented writing**: stable terms, explicit responsibility, semantic preservation, evidence limits | Technical reports, status updates, design reviews, decision memos, and incident reports |
 | [bycloudTypes](bycloudTypes/README.md) | **Hindi/Hinglish video production planning**: narration, meme recommendations and exact cues, animation jobs, reusable layouts, and structural checks | Technical YouTube explainers with selective humour |
@@ -24,6 +25,8 @@ An editorial system for original, technically rigorous articles and Hindi/Hingli
 4. **Publication contract:** SEO/AEO/GEO metadata must make the article findable without replacing clarity, evidence, or a truthful headline.
 
 Where the two styles differ, do not silently switch from Zain to Zen. Do not reduce technical coverage merely to reduce word count. Use section-by-section drafting when requested; otherwise follow the approved brief.
+
+For a TDS submission, also apply the [Towards Data Science guide](Towards_Data_Science/TDS_WRITING_GUIDE.md). Its verified publication requirements govern TDS-specific presentation and submission choices. Passing internal checks does not guarantee editorial acceptance.
 
 ## Default workflow
 
